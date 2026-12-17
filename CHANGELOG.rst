@@ -1,6 +1,17 @@
 Release history
 ===============
 
+`v0.19.3` - 2026-12-17
+----------------------
+
+Changed
+~~~~~~~
+- Ray starting points on diffuse materials are now more precise (closer to the surface).
+
+Fixed
+~~~~~
+- ``marching_step`` and ``marching_step_eps`` were not updated after changing the values with ``rt.set_float()``.
+
 `v0.19.2` - 2026-08-02
 ----------------------
 
@@ -201,6 +212,7 @@ Changed
 - binaries updated to OptiX 7.6
 - raytracing and callbacks workflow explained in the docs 
 
+.. _`v0.19.3`: https://github.com/rnd-team-dev/plotoptix/releases/tag/v0.19.3
 .. _`v0.19.2`: https://github.com/rnd-team-dev/plotoptix/releases/tag/v0.19.2
 .. _`v0.19.1`: https://github.com/rnd-team-dev/plotoptix/releases/tag/v0.19.1
 .. _`v0.19.0`: https://github.com/rnd-team-dev/plotoptix/releases/tag/v0.19.0
